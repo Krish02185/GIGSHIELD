@@ -1,6 +1,15 @@
+.venv/
 venv/
+
+models/
+*.pt
+*.pkl
+*.joblib
+
+data/
+datasets/
+
 __pycache__/
 *.pyc
-node_modules/
+
 .env
-.next/
