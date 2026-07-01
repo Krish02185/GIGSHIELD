@@ -195,3 +195,5 @@ DEVTRAILS FINAL SHOT/
 ---
 
 *GigShield v4.0 — Built with ❤️ for India's 10M+ gig delivery workers*
+
+Trigger Vercel redeploy
